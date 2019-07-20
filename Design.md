@@ -16,5 +16,5 @@ Information about the project.
 #### Wireframe
 Diagram provides overview of the page layout.
 
-ADD in image here
+![](https://github.com/normalfactory/AppointmentApp/blob/master/Data/Data/Documentation/ProjectWireframe.png)
 
